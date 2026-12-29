@@ -1,0 +1,56 @@
+# Ana Barra (أنا برا)
+
+> Order from your car, tap "I'm outside", and the café brings it to you. English and Arabic.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-555555?style=flat-square&logo=sqlite&logoColor=white) ![Durable Objects](https://img.shields.io/badge/Durable%20Objects-555555?style=flat-square&logo=cloudflare&logoColor=white)
+
+## Overview
+
+A web platform for cafés and restaurants, with no app to install. Customers order ahead, the place sees the car colour and plate on a live screen, and payment is made at the car. One sign-in page takes each person to their own side: customer, place or admin.
+
+## Features
+
+- Places sorted by distance, with directions
+- Live order screen with a waiting timer for cars outside
+- Saved cars, favourites and a loyalty card for each place
+- Each place manages its menu, photos, offers, points rules and reports
+- The admin adds places, sets each subscription price and period, and records payments
+- Prices and points are calculated on the server, sign-in attempts are limited and repeated sends do not repeat an order
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Customer orders] --> B[Place sees the order]
+    B --> C[Customer arrives and taps I'm outside]
+    C --> D[Car and plate shown on the place screen]
+    D --> E[Order handed over, paid at the car]
+    E --> F[Points added to the card]
+```
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="images/barra1.jpg" alt="Nearest places"><br><sub>Nearest places</sub></td>
+<td width="50%" align="center"><img src="images/barra2.jpg" alt="A place and its loyalty card"><br><sub>A place and its loyalty card</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/barra3.jpg" alt="The customer's order"><br><sub>The customer's order</sub></td>
+<td width="50%" align="center"><img src="images/barra4.jpg" alt="The place order screen"><br><sub>The place order screen</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/barra5.jpg" alt="Admin"><br><sub>Admin</sub></td>
+<td width="50%" align="center"><img src="images/barra6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
+</tr>
+</table>
+
+## Tech stack
+
+- TypeScript on Cloudflare Workers
+- D1 database
+- Durable Objects with WebSockets for live updates
+- Plain HTML, CSS and JavaScript
+
+> [!NOTE]
+> All places, people and orders shown are made up. Photo credits are in [images/CREDITS.md](images/CREDITS.md).
