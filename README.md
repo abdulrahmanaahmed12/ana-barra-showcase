@@ -15,6 +15,9 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 - Places sorted by distance, with directions
 - Live order screen with a waiting timer for cars outside
 - Saved cars, favourites and a loyalty card for each place
+- Order the same as last time in one tap, and an optional notification when the order is ready
+- The place screen stays awake and rings until answered; an unanswered order is cancelled and the place pauses
+- A printable QR poster for each place, WhatsApp sharing, and add to home screen
 - Each place manages its menu, photos, offers, points rules and reports
 - The admin adds places, sets each subscription price and period, and records payments
 - Prices and points are calculated on the server, sign-in attempts are limited and repeated sends do not repeat an order
