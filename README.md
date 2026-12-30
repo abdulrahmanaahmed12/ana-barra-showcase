@@ -2,11 +2,13 @@
 
 > Order from your car, tap "I'm outside", and the café brings it to you. English and Arabic.
 
+**Live:** https://barra.abdulrahmanbh.com
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-555555?style=flat-square&logo=sqlite&logoColor=white) ![Durable Objects](https://img.shields.io/badge/Durable%20Objects-555555?style=flat-square&logo=cloudflare&logoColor=white)
 
 ## Overview
 
-A web platform for cafés and restaurants, with no app to install. Customers order ahead, the place sees the car colour and plate on a live screen, and payment is made at the car. One sign-in page takes each person to their own side: customer, place or admin.
+A web platform for cafés and restaurants, with no app to install. Customers order ahead, the place sees the car colour and plate on a live screen, and payment is made at the car. One sign-in page takes each person to their own side: customers continue with Google, and places and the admin sign in with a password behind their own link.
 
 ## Features
 
@@ -42,6 +44,10 @@ flowchart LR
 <tr>
 <td width="50%" align="center"><img src="images/barra5.jpg" alt="Admin"><br><sub>Admin</sub></td>
 <td width="50%" align="center"><img src="images/barra6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/barra7.jpg" alt="Sign in"><br><sub>Sign in</sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
