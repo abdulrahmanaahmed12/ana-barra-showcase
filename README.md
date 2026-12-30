@@ -18,6 +18,11 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 - Saved cars, favourites and a loyalty card for each place
 - Order the same as last time in one tap, and an optional notification when the order is ready
 - The place screen stays awake and rings until answered; an unanswered order is cancelled and the place pauses
+- A notification if an order is cancelled, so nobody waits for it
+- A whole menu can be pasted at once and checked before saving
+- The day's summary goes to WhatsApp in one tap
+- "Sold out" for today comes back by itself the next morning
+- Site files stay on the phone for faster opening
 - A printable QR poster for each place, WhatsApp sharing, and add to home screen
 - A Report a problem button on every page, with an optional note and photo
 - Each place manages its menu, photos, offers, points rules and reports
