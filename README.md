@@ -12,7 +12,8 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 
 ## Features
 
-- Places sorted by distance, with directions
+- Places sorted by distance, with directions; search that forgives Arabic spelling differences
+- Share a place with one tap, and a clear notice when the internet drops
 - Live order screen with a waiting timer for cars outside
 - Saved cars, favourites and a loyalty card for each place
 - Order the same as last time in one tap, and an optional notification when the order is ready
