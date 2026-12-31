@@ -30,6 +30,8 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 - An About page with the idea and features in Arabic and English
 - Sales, hourly and top-item charts with a number on every bar
 - A clearly labelled demo café to try without signing in; nothing is sent or saved
+- A clear alert and a large button when you are close to the place
+- Places and the admin can sign in with a fingerprint or face
 - A printable QR poster for each place, WhatsApp sharing, and add to home screen
 - A Report a problem button on every page, with an optional note and photo
 - Each place manages its menu, photos, offers, points rules and reports
