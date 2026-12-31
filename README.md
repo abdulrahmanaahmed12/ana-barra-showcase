@@ -29,6 +29,7 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 - Most ordered items shown from real orders only
 - An About page with the idea and features in Arabic and English
 - Sales, hourly and top-item charts with a number on every bar
+- A clearly labelled demo café to try without signing in; nothing is sent or saved
 - A printable QR poster for each place, WhatsApp sharing, and add to home screen
 - A Report a problem button on every page, with an optional note and photo
 - Each place manages its menu, photos, offers, points rules and reports
@@ -67,7 +68,7 @@ flowchart LR
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><img src="images/barra9.jpg" alt="Reports"><br><sub>Reports</sub></td>
-<td width="50%"></td>
+<td width="50%" align="center" valign="top"><img src="images/barra10.jpg" alt="Demo café"><br><sub>Demo café, try it without signing in</sub></td>
 </tr>
 </table>
 
