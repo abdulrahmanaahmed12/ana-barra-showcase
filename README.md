@@ -50,19 +50,23 @@ flowchart LR
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="images/barra1.jpg" alt="Nearest places"><br><sub>Nearest places</sub></td>
-<td width="50%" align="center"><img src="images/barra2.jpg" alt="A place and its loyalty card"><br><sub>A place and its loyalty card</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra1.jpg" alt="Nearest places"><br><sub>Nearest places</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra2.jpg" alt="A place and its loyalty card"><br><sub>A place and its loyalty card</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="images/barra3.jpg" alt="The customer's order"><br><sub>The customer's order</sub></td>
-<td width="50%" align="center"><img src="images/barra4.jpg" alt="The place order screen"><br><sub>The place order screen</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra3.jpg" alt="The customer's order"><br><sub>The customer's order</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra4.jpg" alt="The place order screen"><br><sub>The place order screen</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="images/barra5.jpg" alt="Admin"><br><sub>Admin</sub></td>
-<td width="50%" align="center"><img src="images/barra6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra5.jpg" alt="Admin"><br><sub>Admin</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra6.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="images/barra7.jpg" alt="Sign in"><br><sub>Sign in</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra7.jpg" alt="Sign in"><br><sub>Sign in</sub></td>
+<td width="50%" align="center" valign="top"><img src="images/barra8.jpg" alt="About"><br><sub>About</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="images/barra9.jpg" alt="Reports"><br><sub>Reports</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
