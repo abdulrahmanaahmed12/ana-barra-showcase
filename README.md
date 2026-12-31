@@ -23,6 +23,10 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 - The day's summary goes to WhatsApp in one tap
 - "Sold out" for today comes back by itself the next morning
 - Site files stay on the phone for faster opening
+- Search finds a dish and shows which places have it and the price
+- See how many orders are ahead of yours
+- Add to an order before the place starts making it
+- Most ordered items shown from real orders only
 - A printable QR poster for each place, WhatsApp sharing, and add to home screen
 - A Report a problem button on every page, with an optional note and photo
 - Each place manages its menu, photos, offers, points rules and reports
