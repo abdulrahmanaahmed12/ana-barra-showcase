@@ -27,6 +27,8 @@ A web platform for cafés and restaurants, with no app to install. Customers ord
 - See how many orders are ahead of yours
 - Add to an order before the place starts making it
 - Most ordered items shown from real orders only
+- An About page with the idea and features in Arabic and English
+- Sales, hourly and top-item charts with a number on every bar
 - A printable QR poster for each place, WhatsApp sharing, and add to home screen
 - A Report a problem button on every page, with an optional note and photo
 - Each place manages its menu, photos, offers, points rules and reports
